@@ -1,0 +1,94 @@
+# Nomica
+
+> A Nomica é uma plataforma de contexto, ontologia e agentes de IA para operações complexas, de Belo Horizonte/MG.
+
+Os agentes executam os processos seguindo as regras da empresa, e as pessoas ficam no comando das decisões. Contratação por assinatura, conforme o uso.
+
+## O que a plataforma faz
+
+- Conhecimento organizado: o que estava espalhado entre pessoas, documentos e sistemas passa a ter um só lugar e um só significado.
+- Processos que andam sozinhos: o trabalho repetitivo e regido por regras sai da mesa da equipe.
+- Tempo para o que importa: as pessoas ficam com as exceções, as decisões e o que nenhum processo previa.
+- Resultados com origem: cada resposta mostra de onde veio, para que a sua equipe confie no que recebe.
+- As regras da sua empresa: os agentes seguem o que vale na sua operação, não um conhecimento genérico.
+- Precisão onde o erro custa caro: prazos, valores e alçadas tratados com rigor.
+- Pessoas no comando: a IA prepara, e quem decide é sempre uma pessoa.
+- Tudo registrado: cada etapa e cada decisão ficam documentadas.
+
+## Segurança
+
+- Dados separados por empresa: as informações de cada cliente ficam isoladas.
+- Acesso por equipe: cada pessoa, e cada agente, vê só o que lhe cabe.
+- Decisão humana nos pontos críticos: nada sensível segue sem aprovação.
+- Rastro completo: é possível saber quem fez o quê, quando e com base em quê.
+- LGPD desde a concepção.
+
+## Áreas em desenvolvimento com parceiros
+
+- Gestão de condicionantes ambientais
+- Gestão de processos de captação de recursos com leis de incentivo à cultura, ao esporte e ao meio ambiente
+- Gestão de faturamento hospitalar e glosa
+
+## Perguntas frequentes
+
+### O que é a Nomica?
+Uma plataforma de contexto, ontologia e agentes de IA que executa processos complexos seguindo as regras da sua empresa, com as pessoas no comando das decisões.
+
+### Para que tipo de processo a Nomica serve?
+Processos repetitivos e regidos por regras, em operações com sistemas que não conversam, regras que mudam e dados espalhados, onde errar custa caro: prazos, valores e alçadas. Hoje estamos desenvolvendo, com parceiros, soluções para gestão de condicionantes ambientais, captação de recursos com leis de incentivo à cultura, ao esporte e ao meio ambiente e faturamento hospitalar.
+
+### Qual a diferença entre a Nomica e uma automação comum?
+A automação comum repete passos fixos e fica na superfície. Os agentes da Nomica trabalham com o conhecimento organizado da sua empresa, seguem as regras dela e chamam a sua equipe quando é hora de decidir.
+
+### O que é ontologia, na prática?
+É o mapa da sua operação: quem faz o quê, com quais regras e por onde cada dado passa entre sistemas e pessoas. É com ele que os agentes entendem o contexto.
+
+### Preciso mudar a forma como a minha empresa trabalha?
+Não. A Nomica parte dos processos, documentos e regras que a sua empresa já tem, sem redesenhar a operação.
+
+### A IA toma decisões sozinha?
+Não. Os agentes fazem o trabalho operacional e chamam a sua equipe nas etapas que exigem decisão.
+
+### Quais modelos de IA a Nomica usa?
+A plataforma não depende de um único fornecedor de IA. O valor está no contexto que os agentes recebem, não no modelo.
+
+### Onde ficam os meus dados?
+Em ambiente protegido, isolados dos dados de outros clientes e tratados conforme a LGPD.
+
+### Quanto tempo leva para começar?
+Depende do processo. O prazo é definido com a sua equipe a partir da demonstração.
+
+### Como funciona a contratação?
+Por assinatura, conforme o uso, com uma configuração inicial da plataforma para a sua operação.
+
+## Vídeo: Na Nomica, agente vai para a escola
+
+Vídeo de 67 segundos (https://nomica.com.br/video/nomica-escola-de-agentes.mp4), narrado pela coruja professora, com telas reais da plataforma e dados fictícios. A metáfora: a Nomica é uma escola de agentes; a empresa traz o processo e a Nomica ensina o agente, que passa a executar o processo em escala, sob a supervisão da equipe. O que se ensina uma vez serve a todos os agentes.
+
+### Como a escola funciona na plataforma
+
+- Biblioteca: o material de estudo: documentos e formulários da empresa
+- Ontologia: o vocabulário da empresa e como os conceitos se relacionam
+- Contexto: a lição de cada tema: o que é, quais regras valem, as evidências e onde procurar
+- Objetos e modelos de dados: o formato da resposta e o caderno onde o agente registra o que faz
+- Assistente do construtor de agentes: a aula prática: a pessoa descreve o trabalho e o assistente monta o fluxo
+- Aprovação humana: a supervisão: nas etapas críticas, o agente só segue com o aval de uma pessoa
+- Publicação: a formatura: a versão aprovada do agente é publicada e entra no ar
+- Execuções: o boletim: cada execução fica registrada
+
+### Transcrição
+
+Todo processo tem um jeito certo de ser feito. Só que esse jeito está espalhado em documentos, planilhas e na cabeça de quem faz. Na Nomica, agente vai para a escola. E eu sou o professor. Você traz o processo; a gente ensina os agentes. A aula começa pelo material. A Nomica se conecta aos sistemas que você já usa e recebe os dados: documentos e formulários entram na Biblioteca. A Ontologia dá o vocabulário da empresa. O Contexto diz o que é cada tema, quais regras valem e onde procurar. Depois, a prática. Você descreve o trabalho com suas palavras. O assistente pergunta o gatilho, as ferramentas, quem aprova e o que entregar, e monta o fluxo na tela. A partir daí, os agentes cuidam de todo o processo. Nas etapas críticas, chamam a sua equipe e só seguem com a aprovação de uma pessoa. O que se ensina uma vez serve a todos os agentes da equipe. É assim, seus processos escalam com inteligência e eficiência! A IA prometeu mágica. A Nomica entrega ordem.
+
+## Fundadores
+
+- André Perché, Produtos e Inovação: Mais de 15 anos em business intelligence e arquitetura de dados, com governança e plataformas em empresas como Globant e Oncoclínicas.
+- Paulo Mattos, Desenvolvimento e Tecnologia: Como CTO da HappyLoop, construiu do zero uma plataforma de agentes de IA para análise de dados em linguagem natural.
+- Pedro Zazá Von Dollinger, Mercado e Gestão: Mais de 15 anos em desenvolvimento de negócios, à frente de operações SaaS B2B, canais e parceiros em empresas de software como a Keevo Software.
+
+## Links
+
+- [Início](https://nomica.com.br/)
+- [Blog](https://nomica.com.br/blog)
+- Contato: conversa@nomica.com.br
+- Nomica Pesquisa e Desenvolvimento Ltda., CNPJ 69.845.586/0001-91, Belo Horizonte/MG
