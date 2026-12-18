@@ -8,7 +8,7 @@ export default {
     const asset = await env.ASSETS.fetch(new Request(request, { headers }));
 
     const size = Number(asset.headers.get('Content-Length'));
-    if (asset.status !== 200 || !size) return asset;
+    if (asset.status !== 200 || !size) { const d = new Response(asset.body, asset); d.headers.set('X-Debug', JSON.stringify([asset.status, [...asset.headers]])); return d; }
 
     const out = new Headers(asset.headers);
     out.set('Accept-Ranges', 'bytes');
