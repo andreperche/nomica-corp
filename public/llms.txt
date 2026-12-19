@@ -12,7 +12,7 @@ Os agentes executam os processos seguindo as regras da empresa, e as pessoas fic
 - Resultados com origem: cada resposta mostra de onde veio, para que a sua equipe confie no que recebe.
 - As regras da sua empresa: os agentes seguem o que vale na sua operação, não um conhecimento genérico.
 - Precisão onde o erro custa caro: prazos, valores e alçadas tratados com rigor.
-- Pessoas no comando: a IA prepara, e quem decide é sempre uma pessoa.
+- Pessoas no comando: a IA prepara e, nas etapas críticas, quem decide é uma pessoa.
 - Tudo registrado: cada etapa e cada decisão ficam documentadas.
 
 ## Segurança
@@ -63,7 +63,7 @@ Por assinatura, conforme o uso, com uma configuração inicial da plataforma par
 
 ## Vídeo: Na Nomica, agente vai para a escola
 
-Vídeo de 67 segundos (https://nomica.com.br/video/nomica-escola-de-agentes.mp4), narrado pela coruja professora, com telas reais da plataforma e dados fictícios. A metáfora: a Nomica é uma escola de agentes; a empresa traz o processo e a Nomica ensina o agente, que passa a executar o processo em escala, sob a supervisão da equipe. O que se ensina uma vez serve a todos os agentes.
+Vídeo de 67 segundos (https://nomica.com.br/video/nomica-escola-de-agentes.mp4), narrado pela coruja da Nomica, com telas reais da plataforma e dados fictícios. A metáfora: a Nomica é uma escola de agentes; a empresa traz o processo e a Nomica ensina o agente, que passa a executar o processo em escala, sob a supervisão da equipe. O que se ensina uma vez serve a todos os agentes.
 
 ### Como a escola funciona na plataforma
 
